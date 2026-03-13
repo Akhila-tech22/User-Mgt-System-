@@ -1,0 +1,90 @@
+.body{
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+}
+.register-body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.register-main{
+   
+    width: 450px;
+}
+.main-top h1{
+    color: #fff;
+    font-size: 35px;
+}
+.main-top {
+    text-align: center;
+}
+small{
+    font-size: 15px;
+    padding-left: 4px;
+    margin-bottom: 10px;
+    color: gray;
+}
+.main-bottom {
+    border-radius: 8px;
+    margin-left: 10px;
+    box-sizing: border-box;
+    padding-left: 33px;
+    background: #111827;
+
+
+}
+.main-bottom h1{
+    color: #fff;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    font-family: emoji;
+    padding-top: 36px;
+        margin-left: -25px;
+}
+.main-bottom h2{
+    color: grey;
+    font-size: 13px;
+    text-align: center;
+    margin-left: -15px;
+    padding: 21px;
+    cursor: pointer;
+
+}
+.form-register label{
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 0.05em;
+    font-family: -webkit-body;
+    
+}
+.form-register input {
+    border-radius: 0%;
+    margin-bottom: 15px;
+    width: 360px;
+    height: 40px;
+}
+.register-btn {
+    width: 360px;
+    height: 50px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+   transition: all 0.3s ease;
+}
+.register-btn:hover {
+    transform: translateY(-3px);
+    
+}
+h3{
+    color: grey;
+    font-size: 12px;
+    text-align: center;
+    padding: 10px;
+}

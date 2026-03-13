@@ -1,0 +1,308 @@
+
+.dash-container{
+    min-height: 100vh;
+    width: 100%;
+    background-color:  #f9fafb;   
+
+}
+.dash-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    
+}
+.dash-h1{
+     color: black;
+    margin: 55px 0 29px 39px;
+}
+.dash-header-btn{
+     border: 2px #dc2626 solid;
+    color: #fff;
+    margin: 0 29px 0;
+    width: 97px;
+    height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    background-color: #dc2626;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.dash-header-btn:hover {
+    transform: translateY(-2px);
+    background-color: brown;
+    color: #fff;
+    border: 2px brown solid;
+    }
+.search-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search-area input{
+    height: 42px;
+    border-radius: 8px;
+    border: 1px grey solid;
+    width: 426px;
+    margin: 28px;
+    background-color: #ffffff !important;
+}
+.addNew{
+    margin: 0 29px 0;
+    background-color: #4f46e5;
+    width: 155px;
+    color: #ffffff;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+.addNew:hover{
+    transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.dash-main-body{
+    display: block;
+    width: 100%;
+     margin-top: 30px;
+    padding: 0 40px; 
+}
+table{
+    width: 95%;
+    margin: 8px 25px 8px 0;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    
+}
+thead {
+      background-color: #f3f4f6;
+}
+th{
+    text-align: left;
+    padding: 16px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #6b7280;
+    background: #f9fafb;
+}
+
+td{
+    padding: 18px 16px;
+    border-top: 1px solid #e5e7eb;
+}
+.btn-edit {
+    display: inline-block;
+     margin-right: 15px;
+    color: #2563eb;   
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.btn-edit:hover{
+    text-decoration: underline;
+}
+.btn-delete {
+    display: inline-block;
+    color: #dc2626;  
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.btn-delete:hover{
+    text-decoration: underline;
+}
+.addModal {
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.addModal-body{
+     border: 2px #8080804d solid;
+    width: 413px;
+    height: 396px;
+    border-radius: 10px;
+    background-color: rgb(83, 80, 75);
+}
+.addModal-h1 {
+    margin: 27px;
+    font-size: 23px;
+    color: #fff;
+}
+.addModal-from {
+    margin: 27px;
+  
+}
+.addModal-grp {
+    margin-bottom: 8px;
+}
+.addModal-input {
+    width: 360px;
+     background-color: #ffffff !important;
+     border: 2px rgb(230, 220, 220) solid;
+     color: #000;
+}
+.addModal-btn {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+    justify-content: end;
+
+}
+.btn-cancel{
+    cursor: pointer;
+    border: 2px grey solid;
+   background: #d1d5db; 
+    width: 90px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #374151; 
+
+}
+.btn-addUser {
+    cursor: pointer;
+    border: 2px grey solid;
+    background: rgb(0, 47, 52);
+    width: 90px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+
+}
+.editModal-body {
+      border: 2px #8080804d solid;
+    width: 413px;
+    height: 319px;
+    border-radius: 10px;
+     background-color: rgb(83, 80, 75);
+}
+.deleteModal-body{
+border: 2px #8080804d solid;
+    width: 413px;
+    height: 192px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+.deleteModal-body p{
+    margin-left: 12px;
+
+}
+.deleteModal-h1{
+        margin: 27px;
+    font-size: 23px;
+    color: #000
+}
+
+.delModal-btn{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    margin-top: 30px;
+    margin-right: 10px;
+}
+.btn-deleteUser{
+           border: 2px grey solid;
+   background: red; 
+    width: 90px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff; 
+    border: 2px red solid;
+    cursor: pointer;
+}
+.logout-body {
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logout-main{
+   border: 2px #8080804d solid;
+    width: 413px;
+    height: 160px;
+    border-radius: 10px;
+   background-color: #eef1f5;
+}
+.logout-main p {
+    color: #000;
+    text-align: center;
+    padding-top: 14px;
+}
+.logout-btn {
+    display: flex;
+    margin-top: 55px;
+    justify-content: space-around;
+}
+.logout-no, .logout-yes {
+    color: #000;
+    border-radius: 5px;
+    width: 80px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+     transition: color 0.2s ease;
+}
+.logout-no {
+    background-color: #6b7280;
+    border: 2px #6b7280 solid; 
+
+}
+.logout-yes{
+    background-color: #ef4444;
+}
+.logout-no:hover {
+      background-color: #4b5563;
+    border: 2px #4b5563 solid;
+    transform: translateY(-2px);
+}
+.logout-yes:hover {
+     background-color: #dc2626;
+    border: 2px #dc2626 solid;
+    transform: translateY(-2px);
+}
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.pagination button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.active-page {
+  background-color: black;
+  color: white;
+}
+ 

@@ -1,0 +1,114 @@
+body {
+    background-color: black;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main-body {
+    width: 410px;
+    height: 550px;   
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+    text-align: center;
+}
+
+.text-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.left h1 {
+    color: white;
+    font-size: 42px;
+    margin: 0;
+}
+
+.right {
+    background-color: white;
+    padding: 5px 20px;
+    border-radius: 6px;
+}
+
+.right h1 {
+    color: black;
+    font-size: 42px;
+    margin: 0;
+}
+
+.text-bottom p {
+    color: #9ca3af;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.bottom {
+    flex: 1;   /* THIS IS IMPORTANT */
+    background: #111827;
+    border-radius: 12px;
+    padding: 40px;
+  
+}
+.header {
+  display: flex;
+  flex-direction: column;
+}
+.login-h2{ 
+    color: #fff;
+    font-size: 30px;
+    margin: 0;
+   
+}
+.login-p{
+    color: #fff;
+    margin-top: 15px;
+}
+label{
+    color: grey;
+    display: block;
+     margin-bottom: 11px;
+
+}
+input {
+       width: 317px;
+    height: 35px;
+    border-radius: 8px;
+    background: black;
+    border: 1px #fff solid;
+    color: white;
+}
+.form-group {
+     margin-bottom: 25px;
+}
+.btn{
+        background: #fff;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-top: 35px;
+     margin-bottom: 18px;
+    width: 100%;
+}
+small {
+    color: #fff;
+    margin-top: 10px;
+    padding-left: 45px;
+}

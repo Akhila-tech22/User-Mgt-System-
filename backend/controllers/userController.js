@@ -48,7 +48,8 @@ export const register = async (req,res) => {
         user : {
             name : user.name,
             email : user.email,
-             _id: user._id
+             _id: user._id,
+             image : user.image
         },
         userToken : generatedToken
     })
@@ -97,7 +98,8 @@ export const login = async (req,res) => {
         user : {
             email : findUser.email,
             name : findUser.name,
-             _id: findUser._id
+             _id: findUser._id,
+             image : findUser.image  
         },
         userToken : generatedToken
     })
@@ -181,7 +183,7 @@ export const uploadImg = async (req,res) => {
 
    res.status(200).json({
      message:"Img Upload successfully",
-     image:imgpath
+     user
    })
 
  }catch(error){
@@ -210,6 +212,7 @@ export const removeImg = async (req,res) => {
 
    res.status(200).json({
      message:"Img removed successfully",
+     user
    })
 
  }catch(error){

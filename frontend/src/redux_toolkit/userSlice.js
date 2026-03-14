@@ -86,6 +86,7 @@ export const removeUpload = createAsyncThunk(
                 {id},
                  {headers :{ Authorization: `Bearer ${token}`}}
             )
+            return res.data;
         }catch(error) {
             return rejectWithValue(
         error.response?.data?.message || "Edit failed"
@@ -102,8 +103,7 @@ const userAuth = createSlice({
         error : null,
        isAuthenticated : localStorage.getItem("userToken") ? true : false,
         userToken : JSON.parse(localStorage.getItem("userToken")) || null,
-        user : JSON.parse(localStorage.getItem("user")) || null,
-        imgUrl : JSON.parse(localStorage.getItem("image")) || ''
+        user : JSON.parse(localStorage.getItem("user")) || null
     
     },
     reducers: {
@@ -190,8 +190,8 @@ const userAuth = createSlice({
              state.error = null;
         })
         .addCase(userUpload.fulfilled, (state , action) => {
-            state.imgUrl = action.payload.image
-            localStorage.setItem("image", JSON.stringify(action.payload.image))
+            state.user = action.payload.user
+           localStorage.setItem("user", JSON.stringify(action.payload.user))
         })
         .addCase(userUpload.rejected, (state, action) => {
             state.error = action.payload;
@@ -202,10 +202,10 @@ const userAuth = createSlice({
         .addCase(removeUpload.pending , (state) => {
             state.error = null;
         })
-        .addCase(removeUpload.fulfilled , (state, action) => {
-            state.imgUrl = ''
-             localStorage.removeItem("image")
-        })
+            .addCase(removeUpload.fulfilled , (state, action) => {
+                state.user = action.payload.user
+                localStorage.setItem("user", JSON.stringify(action.payload.user))
+            })
         .addCase(removeUpload.rejected , (state, action) => {
             state.error = action.payload;
         })

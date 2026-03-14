@@ -9,9 +9,8 @@ import { toast } from "react-toastify";
 const Profile = () => {
 
 
-    
-    const user = JSON.parse(localStorage.getItem("user"))
-   const imgUrl = useSelector((state) => state.userRegister.imgUrl)
+    const user = useSelector((state) => state.userRegister.user)
+
     const navigate = useNavigate();
     const dispatch = useDispatch();
     const [pop, setPop] = useState(false)
@@ -109,22 +108,22 @@ const Profile = () => {
                                 <div className="account-left">
                     <p>PROFILE PICTURE</p>
                     <div className="letter-div">
-                      {imgUrl ? (
-      <img src={`http://localhost:3001${imgUrl}`} alt="profile" />
-    ) : (
-      <span>{user.name.charAt(0)}</span>
-    )}
+        {user?.image ? (
+  <img src={`http://localhost:3001${user.image}`} alt="profile" />
+) : (
+  <span>{user?.name?.charAt(0)}</span>
+)}
         </div>
                   
                     <div className="left-one" onClick={() => {
-                        if(imgUrl) {
+                        if(user?.image) {
                             cancelImg();
                         } else{
                             document.getElementById('input-field').click()
                         }
                      }}>
 
-                        {imgUrl ? 'cancel Image': 'Upload An Image' }
+                        {user?.image ? 'cancel Image': 'Upload An Image' }
                     </div>
 
                     <input 
